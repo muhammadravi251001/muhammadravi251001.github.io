@@ -84,11 +84,13 @@
     .then((res) => (res.ok ? res.json() : null))
     .then((data) => {
       if (!data) return;
+      const papers = document.getElementById("stat-papers");
       const cit = document.getElementById("stat-citations");
       const hidx = document.getElementById("stat-hindex");
       const i10 = document.getElementById("stat-i10");
       const updated = document.getElementById("stat-updated");
 
+      if (papers && data.papers !== undefined && data.papers !== null) papers.textContent = data.papers;
       if (cit && data.citations !== undefined && data.citations !== null) cit.textContent = data.citations;
       if (hidx && data.h_index !== undefined && data.h_index !== null) hidx.textContent = data.h_index;
       if (i10 && data.i10_index !== undefined && data.i10_index !== null) i10.textContent = data.i10_index;
