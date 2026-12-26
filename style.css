@@ -130,6 +130,15 @@ body {
 }
 
 /* Stats */
+.stats-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.stats-box .stat-group:last-child {
+  margin-top: auto;
+}
+
 .stat-group-label {
   font-size: 9px;
   color: var(--accent);
