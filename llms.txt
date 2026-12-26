@@ -1,6 +1,6 @@
 # Muhammad Ravi Shulthan Habibi
 
-> Personal website of Muhammad Ravi Shulthan Habibi, styled as a classic 8-bit RPG status screen.
+> Personal website of Muhammad Ravi Shulthan Habibi (Senior AI Engineer at Mekari), styled as a classic 8-bit RPG status screen.
 
 ## Profiles
 - [LinkedIn](https://www.linkedin.com/in/muhammad-ravi-shulthan-habibi/)
