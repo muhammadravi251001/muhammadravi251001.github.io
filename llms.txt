@@ -11,7 +11,7 @@
 
 ## Notices
 - I don't store a resume here, as I hope to keep my LinkedIn updated regularly. If you'd like to connect or collaborate, feel free to email me at muhammadravi251001@gmail.com, and I'll gladly share my resume from there. I'm usually pretty quick to reach out too if something catches my eye.
-- AI can do the majority of what we used to do manually, except for critical thinking. Period. This simple website is built with AI (Gemini Helium, low effort) as well.
+- AI can do the majority of what we used to do manually, including creating this simple website (Gemini Helium, low effort), except for critical thinking. Period.
 - Quote (Imam Al-Ghazali, Mizan al-'Amal / The Criterion of Action, c. 1095 CE / 488 AH): "مَنْ لَمْ يَشُكَّ لَمْ يَنْظُرْ، وَمَنْ لَمْ يَنْظُرْ لَمْ يُبْصِرْ، وَمَنْ لَمْ يُبْصِرْ بَقِيَ فِي الْعَمَى وَالضَّلَالِ" ("He who does not doubt does not look; he who does not look does not see; and he who does not see remains in blindness and error.")
 
 ## Machine-Readable Data
