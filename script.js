@@ -99,4 +99,21 @@
     .catch(() => {
       // Keep default "--" placeholders if scholar.json is unavailable
     });
+
+  // ---- Live Jakarta (WIB / UTC+7) Clock ----
+  const clockEl = document.getElementById("wib-clock");
+  if (clockEl) {
+    const fmt = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Asia/Jakarta",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hour12: false,
+    });
+    const tick = () => {
+      clockEl.textContent = fmt.format(new Date());
+    };
+    tick();
+    setInterval(tick, 1000);
+  }
 })();

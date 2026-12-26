@@ -301,6 +301,29 @@ body {
   text-decoration: underline;
 }
 
+.clock-box {
+  text-align: right;
+  padding: 8px 12px;
+  background: rgba(5, 15, 61, 0.7);
+  border: 3px solid var(--border);
+  box-shadow: inset 0 0 0 2px var(--border-inner);
+}
+
+.clock-label {
+  display: block;
+  font-size: 8px;
+  color: var(--cyan);
+  margin-bottom: 4px;
+}
+
+.clock-time {
+  display: block;
+  font-size: 13px;
+  color: var(--accent);
+  text-shadow: 2px 2px 0 #000;
+  letter-spacing: 1px;
+}
+
 @keyframes blink {
   50% {
     opacity: 0;
