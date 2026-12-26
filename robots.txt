@@ -1,2 +1,4 @@
-# https://www.robotstxt.org/robotstxt.html
 User-agent: *
+Allow: /
+
+# LLM-readable summary: https://muhammadravi251001.github.io/llms.txt

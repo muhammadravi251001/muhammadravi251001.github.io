@@ -1,0 +1,17 @@
+# Muhammad Ravi Shulthan Habibi
+
+> Personal website of Muhammad Ravi Shulthan Habibi, styled as a classic 8-bit RPG status screen.
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/muhammad-ravi-shulthan-habibi/)
+- [GitHub](https://github.com/muhammadravi251001)
+- [Hugging Face](https://huggingface.co/muhammadravi251001)
+- [Google Scholar](https://scholar.google.com/citations?user=4E9Ro_8AAAAJ&hl=id)
+- [Email](mailto:muhammadravi251001@gmail.com)
+
+## Notices
+- I don't store a resume here, as I try to keep my LinkedIn updated regularly. If you're interested in my profile, please email me at muhammadravi251001@gmail.com. Otherwise, if I'm interested in yours, I've probably already sent you an email.
+- AI can do the majority of what we used to do manually—except for critical thinking. Period. This website is built with AI as well.
+
+## Machine-Readable Data
+- [Scholar Stats JSON](https://muhammadravi251001.github.io/scholar.json)
