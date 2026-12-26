@@ -1,4 +1,4 @@
-name: Update Google Scholar Stats
+name: Update Scholar Stats (OpenAlex)
 
 on:
   schedule:
@@ -20,49 +20,40 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Fetch Scholar stats
+      - name: Fetch stats from OpenAlex API
         run: |
           python - <<'EOF'
           import json
-          import re
           import urllib.request
           from datetime import datetime, timezone
 
-          user_id = "4E9Ro_8AAAAJ"
-          url = f"https://scholar.google.com/citations?user={user_id}&hl=en"
+          openalex_id = "A5102690059"
+          url = f"https://api.openalex.org/authors/{openalex_id}"
           req = urllib.request.Request(
               url,
-              headers={
-                  "User-Agent": (
-                      "Mozilla/5.0 (X11; Linux x86_64) "
-                      "AppleWebKit/537.36 (KHTML, like Gecko) "
-                      "Chrome/124.0.0.0 Safari/537.36"
-                  )
-              },
+              headers={"User-Agent": "muhammadravi251001.github.io (mailto:muhammadravi251001@gmail.com)"},
           )
 
-          try:
-              with urllib.request.urlopen(req, timeout=20) as resp:
-                  html = resp.read().decode("utf-8", errors="ignore")
-              values = re.findall(r'class="gsc_rsb_std">(\d+)<', html)
-              if len(values) < 5:
-                  print("Could not parse Scholar stats (likely rate-limited); keeping existing scholar.json.")
-                  raise SystemExit(0)
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              author = json.loads(resp.read().decode("utf-8"))
 
-              data = {
-                  "user": user_id,
-                  "profile_url": f"https://scholar.google.com/citations?user={user_id}&hl=id",
-                  "citations": int(values[0]),
-                  "h_index": int(values[2]),
-                  "i10_index": int(values[4]),
-                  "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
-              }
-              with open("scholar.json", "w", encoding="utf-8") as f:
-                  json.dump(data, f, indent=2)
-                  f.write("\n")
-              print("Updated scholar.json:", data)
-          except Exception as exc:
-              print("Skipping update due to error:", exc)
+          stats = author.get("summary_stats", {})
+          data = {
+              "source": "openalex",
+              "openalex_id": openalex_id,
+              "profile_url": "https://scholar.google.com/citations?user=4E9Ro_8AAAAJ&hl=id",
+              "papers": author.get("works_count"),
+              "citations": author.get("cited_by_count"),
+              "h_index": stats.get("h_index"),
+              "i10_index": stats.get("i10_index"),
+              "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+          }
+
+          with open("scholar.json", "w", encoding="utf-8") as f:
+              json.dump(data, f, indent=2)
+              f.write("\n")
+
+          print("Updated scholar.json:", data)
           EOF
 
       - name: Commit and push if changed
@@ -71,7 +62,7 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add scholar.json
-            git commit -m "chore: update Google Scholar stats"
+            git commit -m "chore: update Scholar stats from OpenAlex"
             git push
           else
             echo "No changes to scholar.json"
