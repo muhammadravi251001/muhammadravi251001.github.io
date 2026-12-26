@@ -8,5 +8,5 @@ Monolithic 8-bit RPG status screen personal website hosted directly on GitHub Pa
 - `script.js` — Web Audio 8-bit SFX, keyboard navigation, and `scholar.json` loader
 - `llms.txt` — Plain-text/Markdown summary for AI bots and crawlers
 - `robots.txt` — Crawler rules
-- `scholar.json` — Cached Google Scholar stats
+- `scholar.json` - Cached Scholar stats (from OpenAlex API)
 - `.github/workflows/update-scholar.yml` — Weekly GitHub Action to refresh `scholar.json`
