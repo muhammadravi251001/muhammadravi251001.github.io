@@ -1,6 +1,5 @@
 (() => {
-  // ---- 8-bit Web Audio Synthesizer (no external audio files needed) ----
-  let soundEnabled = true;
+  // ---- 8-bit Web Audio Synthesizer (always on, no external audio files) ----
   let audioCtx = null;
 
   function ensureAudio() {
@@ -14,7 +13,6 @@
   }
 
   function playTone(freq, duration = 0.06, type = "square", volume = 0.06, slideTo = null) {
-    if (!soundEnabled) return;
     ensureAudio();
     if (!audioCtx) return;
 
@@ -44,22 +42,6 @@
   function sfxConfirm() {
     playTone(660, 0.06, "square", 0.06);
     setTimeout(() => playTone(990, 0.09, "square", 0.06), 55);
-  }
-
-  function sfxToggle(on) {
-    playTone(on ? 440 : 300, 0.08, "triangle", 0.07, on ? 780 : 180);
-  }
-
-  // Sound toggle button
-  const soundBtn = document.getElementById("sound-toggle");
-  const soundState = document.getElementById("sound-state");
-  if (soundBtn && soundState) {
-    soundBtn.addEventListener("click", () => {
-      soundEnabled = !soundEnabled;
-      soundBtn.setAttribute("aria-pressed", String(soundEnabled));
-      soundState.textContent = soundEnabled ? "ON" : "OFF";
-      if (soundEnabled) sfxToggle(true);
-    });
   }
 
   // ---- RPG Menu Navigation ----
