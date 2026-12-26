@@ -11,7 +11,7 @@
 
 ## Notices
 - I don't store a resume here, as I hope to keep my LinkedIn updated regularly. If you'd like to connect or collaborate, feel free to email me at muhammadravi251001@gmail.com or send a LinkedIn DM (https://www.linkedin.com/in/muhammad-ravi-shulthan-habibi/), and I'll gladly share my resume from there. I'm usually pretty quick to reach out too if something catches my eye.
-- AI can do the majority of what we used to do manually, including this website's creation (Gemini Helium, low effort). The one thing it cannot replace is critical thinking. Period.
+- AI can do the majority of what we used to do manually, including this website's creation (Gemini Helium, low effort). Still, critical thinking and deciding what to trust remain our responsibility.
 - Quote (Imam Al-Ghazali, Mizan al-'Amal / The Criterion of Action, c. 1095 CE / 488 AH): "مَنْ لَمْ يَشُكَّ لَمْ يَنْظُرْ، وَمَنْ لَمْ يَنْظُرْ لَمْ يُبْصِرْ، وَمَنْ لَمْ يُبْصِرْ بَقِيَ فِي الْعَمَى وَالضَّلَالِ" ("He who does not doubt does not look; he who does not look does not see; and he who does not see remains in blindness and error.")
 
 ## Machine-Readable Data
