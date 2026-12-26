@@ -130,11 +130,22 @@ body {
 }
 
 /* Stats */
+.stat-group-label {
+  font-size: 9px;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.stat-divider {
+  border-top: 2px dashed rgba(248, 248, 248, 0.35);
+  margin: 14px 0;
+}
+
 .stat-list {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  margin-bottom: 16px;
+  margin-bottom: 4px;
 }
 
 .stat-row {
