@@ -266,6 +266,34 @@ body {
   color: var(--cyan);
 }
 
+.quote-block {
+  margin-top: 4px;
+}
+
+.quote-ar {
+  font-family: "Amiri", "Traditional Arabic", "Noto Naskh Arabic", "Tahoma", sans-serif;
+  font-size: 18px;
+  line-height: 1.9;
+  color: var(--accent);
+  text-align: right;
+  margin-bottom: 8px;
+}
+
+.quote-en {
+  font-size: 9.5px;
+  line-height: 1.8;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.quote-author {
+  display: block;
+  font-style: normal;
+  font-size: 9px;
+  color: var(--cyan);
+  text-align: right;
+}
+
 .inline-link {
   color: var(--accent);
   text-decoration: none;
