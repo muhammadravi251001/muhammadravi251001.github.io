@@ -94,7 +94,7 @@
       if (cit && data.citations !== undefined && data.citations !== null) cit.textContent = data.citations;
       if (hidx && data.h_index !== undefined && data.h_index !== null) hidx.textContent = data.h_index;
       if (i10 && data.i10_index !== undefined && data.i10_index !== null) i10.textContent = data.i10_index;
-      if (updated && data.updated_at) updated.textContent = `OPENALEX: ${data.updated_at}`;
+      if (updated && data.updated_at) updated.textContent = `UPDATED AT: ${data.updated_at} (OPENALEX)`;
     })
     .catch(() => {
       // Keep default "--" placeholders if scholar.json is unavailable
